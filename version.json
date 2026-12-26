@@ -1,0 +1,31 @@
+{
+    "version": "0.1.18",
+    "windows": {
+        "parts": [
+            "files/0.1.18-windows-00",
+            "files/0.1.18-windows-01",
+            "files/0.1.18-windows-02",
+            "files/0.1.18-windows-03",
+            "files/0.1.18-windows-04",
+            "files/0.1.18-windows-05",
+            "files/0.1.18-windows-06",
+            "files/0.1.18-windows-07"
+        ],
+        "sha256": "d294a3f8f330435784b4bddeaa33b3c4b9bfb308ca730d56921a2c9094ffc3b2",
+        "size": 178582421
+    },
+    "quest": {
+        "parts": [
+            "files/0.1.18-quest-00",
+            "files/0.1.18-quest-01",
+            "files/0.1.18-quest-02",
+            "files/0.1.18-quest-03",
+            "files/0.1.18-quest-04",
+            "files/0.1.18-quest-05",
+            "files/0.1.18-quest-06",
+            "files/0.1.18-quest-07"
+        ],
+        "sha256": "b0c3085959e8d213800bacf59b6eb38b052bf72fe3b754005a66e96adc355661",
+        "size": 197741982
+    }
+}

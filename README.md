@@ -1,5 +1,5 @@
 # Chop VR
 
-Downloads are under **Releases** on the right: the zip is for Windows, the apk is for Quest.
+The game looks here for new versions when it starts and updates itself.
 
-The game looks here for new versions when it starts.
+The folder `files` holds the newest version in pieces, `version.json` says how they go together. Get the first copy of the game from a friend.
